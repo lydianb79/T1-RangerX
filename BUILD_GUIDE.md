@@ -17,8 +17,8 @@ printing in LW-PLA – not a copy of the foam mouldings, and not affiliated with
 |---|---|
 | Wingspan / length | 730 / 632 mm |
 | Wing area | 11.47 dm² (stabiliser 2.52 dm², fin 0.91 dm²) |
-| Estimated flying weight | ≈ 702 g with a 170 g battery (printed parts ≈ 289 g) |
-| Estimated wing loading | ≈ 61.2 g/dm² |
+| Estimated flying weight | ≈ 701 g with a 170 g battery (printed parts ≈ 288 g) |
+| Estimated wing loading | ≈ 61.1 g/dm² |
 | **Centre of gravity** | **197 mm behind the nose face** (pointers under both wing roots) |
 | Servos | 3 × 9 g: two ailerons, one elevator. No rudder |
 | Transport | Wings slide off the spar (one screw), tail slides out of the pod (one screw) |
@@ -62,13 +62,14 @@ been sliced once by Bambu Studio. Times and weights are the slicer's.
 |  | 4 | Body REAR + tail mount | 2h 42m | 22.0 g |
 |  | 5 | Hatches (domed shells, standing) | 1h 47m | 10.1 g |
 |  | 6 | Tip sections | 2h 22m | 23.3 g |
-| `RangerX_3_Hard-parts_PLA` | 1 | Motor mounts + motor plates | 1h 8m | 22.3 g |
-|  | 2 | Root ribs + bay parts | 1h 48m | 43.4 g |
-|  | 3 | Horns, backplates, servo covers, keys, pins | 42m 6s | 16.2 g |
+| `RangerX_3_Hard-parts_PLA` | 1 | Motor mounts + motor plates | 1h 20m | 22.1 g |
+|  | 2 | Root ribs + bay parts | 1h 55m | 43.1 g |
+|  | 3 | Horns, backplates, servo covers, keys, pins | 43m 12s | 16.1 g |
 | `RangerX_4_Skid-CamMount_TPU` | 1 | Belly skid + O4 Lite camera cradle | 27m 23s | 6.3 g |
 
-About 29 hours of printing in total. The filament presets are Bambu PLA Aero, Bambu PLA Basic and Bambu TPU 95A:
-**if you use another LW-PLA, change the filament preset** (temperature and flow) and keep everything else.
+About 29 hours of printing in total. The filament presets are Bambu PLA Aero, eSUN PLA+ and Bambu TPU 95A,
+unchanged, and every project is set to the **Textured PEI plate**. With another LW-PLA, change only the filament preset
+(temperature and flow, see section 3) and keep everything else.
 
 Tall parts are turned with their long, stiff side along Y, because the A1 moves its bed along Y. Do not re-arrange or
 auto-orient them.
@@ -104,7 +105,7 @@ work because every layer is one closed line. Print **one part per plate**.
 
 | File | Print | Notes |
 |---|---|---|
-| `15_motor_mount_R`, `_L` | 1 + 1 | Short bracket under the leading edge. Stands on the motor face. 2 walls, 25 % infill. **PETG or ASA if you fly in summer** – PLA softens next to a warm motor |
+| `15_motor_mount_R`, `_L` | 1 + 1 | Short bracket under the leading edge. Stands on the motor face. 2 walls, 25 % infill. Printed in eSUN PLA+ with the rest of the hard parts; **PETG or ASA if you fly in hot weather** – PLA+ also softens next to a warm motor |
 | `16_motor_plate_R`, `_L` | 1 + 1 | Flat, 4 walls. Holes for 9 × 9 and 12 × 12 mm M2; two ears for the screws into the mount |
 | `17_body_rib_R`, `_L` | 1 + 1 | Flat, bosses up |
 | `18_wing_rib_R`, `_L` | 1 + 1 | Rib flat, tongue up. **R and L are different** (upper / lower tongue) |
@@ -137,11 +138,9 @@ work because every layer is one closed line. Print **one part per plate**.
 | Slice gap closing radius (Quality → Precision) | **0.001 mm** – the rib slits are only 0.12 mm wide and the default of 0.049 closes them |
 | Bottom shell layers | 3 |
 | Layer height / line width | 0.24 mm / 0.42 mm |
-| Nozzle temperature | 240–250 °C (foaming range – calibrate) |
-| Flow ratio | ≈ 0.50–0.55 once foaming (calibrate) |
-| Bed | 55–60 °C, textured PEI, glue stick |
-| Speed | 30–40 mm/s outer wall |
-| Part cooling | 0–20 % |
+| Filament preset | **Bambu PLA Aero @BBL A1**, unchanged: 220 °C, flow ratio 0.60, max. 6 mm³/s, fan 60–80 % |
+| Bed | Textured PEI plate, 65 °C (preset), thin layer of glue stick |
+| Speed | 40 mm/s outer wall, acceleration 2000–3000 mm/s² |
 | Brim | 6 mm outer brim |
 
 How it works: each rib is a 0.12 mm slit running from the underside up to 0.8 mm below the top skin. The nozzle follows
@@ -169,9 +168,11 @@ full outline):
 there, that the 3 mm rod fits its tube, and that the two beads of each rib have fused. If ribs are missing, the gap
 closing radius is still at its default.
 
-Calibration: print a single-wall cube at 250 °C and lower the flow ratio until the wall measures 0.45–0.50 mm. Use that
-flow for all LW-PLA parts. Weigh your first wing panel against the table in section 2: much heavier means the filament
-is not foaming enough.
+The projects use Bambu's own PLA Aero preset, which is tuned for this filament: leave temperature and flow as they
+are. Weigh your first wing panel against the table in section 2: if it is clearly heavier, the filament is foaming
+less than the preset expects – dry the spool and check that the preset really is "Bambu PLA Aero". With another brand
+of LW-PLA (colorFabb LW-PLA and similar) use that brand's settings instead: typically 240–250 °C, flow about 0.5,
+little part cooling – calibrate with a single-wall cube until the wall measures 0.45–0.50 mm.
 
 ### LW-PLA normal mode (pod, hatches, tail mount, tip sections)
 
@@ -333,7 +334,7 @@ Tail: unplug the elevator lead, loosen the clamp screw, pull the boom out. The l
 - Wing incidence is built in (2° at the root, 1.5° washout). Elevator neutral, ailerons neutral.
 - Throws to start with: ailerons ±12 mm, elevator ±10 mm at the trailing edge, 30 % expo.
 - Check control directions in MANUAL and the stabilisation directions in ANGLE before the first launch.
-- Launch: firm, level throw at about 70 % throttle, or auto-launch. With ≈ 61.2 g/dm² it needs flying speed – do not
+- Launch: firm, level throw at about 70 % throttle, or auto-launch. With ≈ 61.1 g/dm² it needs flying speed – do not
   throw it upwards.
 
 ## 8. Estimated weights
@@ -345,13 +346,13 @@ Tail: unplug the elevator lead, loosen the clamp screw, pull the boom out. The l
 | Tail: mount, stabiliser halves, fin, tip caps | 34 |
 | Motor mounts and motor plates | 22 |
 | Root ribs, boom socket | 31 |
-| Other small PLA parts, TPU skid and camera cradle | 25 |
-| **Printed total** | **≈ 289** |
+| Other small PLA parts, TPU skid and camera cradle | 24 |
+| **Printed total** | **≈ 288** |
 | Carbon (spar, boom, rods) | 34 |
 | Motors, props, ESCs, servos, FC, video, GPS, wiring | 169 |
 | Screws, magnets, pushrods, glue, tape, velcro | 40 |
 | Battery (4S 1500 mAh LiPo (80 x 35 x 30 mm)) | 170 |
-| **Flying weight** | **≈ 702** |
+| **Flying weight** | **≈ 701** |
 
 Printed weights are Bambu Studio's filament figures and include the spare keys, pins, horn and backplate. Run `.venv/bin/python cad/massprops.py` for the full table, part by part, and the battery
 position it implies. A printed airframe is heavier than the moulded foam original; a longer pack does not fit: the belly rises

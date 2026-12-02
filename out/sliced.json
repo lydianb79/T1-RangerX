@@ -106,7 +106,7 @@
    "03_body_centre"
   ],
   "grams": 16.01,
-  "time": "2h 44m 48s",
+  "time": "2h 44m 47s",
   "vase": "outline: 530 layers, 0 incomplete (worst coverage 100 %)"
  },
  {
@@ -118,7 +118,7 @@
    "05_tail_mount"
   ],
   "grams": 22.03,
-  "time": "2h 42m 12s",
+  "time": "2h 42m 16s",
   "vase": ""
  },
  {
@@ -158,8 +158,8 @@
    "16_motor_plate_L",
    "16_motor_plate_R"
   ],
-  "grams": 22.32,
-  "time": "1h 8m 53s",
+  "grams": 22.14,
+  "time": "1h 20m 24s",
   "vase": ""
  },
  {
@@ -178,8 +178,8 @@
    "27_boom_socket",
    "29_hatch_handle"
   ],
-  "grams": 43.43,
-  "time": "1h 48m 22s",
+  "grams": 43.09,
+  "time": "1h 55m 41s",
   "vase": ""
  },
  {
@@ -195,8 +195,8 @@
    "31_servo_cover_R",
    "32_servo_cover_elev"
   ],
-  "grams": 16.2,
-  "time": "42m 6s",
+  "grams": 16.07,
+  "time": "43m 12s",
   "vase": ""
  },
  {

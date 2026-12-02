@@ -24,6 +24,7 @@ WORK = os.path.join(ROOT, "out", "projects_work")
 DEST = os.path.join(ROOT, "projects")
 BED, GAP = 256.0, 1.2          # plate size and Bambu Studio's plate spacing factor
 MACHINE = "Bambu Lab A1 0.4 nozzle"
+BED_TYPE = "Textured PEI Plate"
 
 SLOW = {"outer_wall_speed": "40", "inner_wall_speed": "60", "sparse_infill_speed": "80", "default_acceleration": "3000",
         "outer_wall_acceleration": "2000", "travel_speed": "250"}
@@ -66,8 +67,8 @@ PROJECTS = {
                               ("LW-PLA/13_stab_tip_L", 1, {"brim_width": "5"}, "Stabiliser tip left"),
                               ("LW-PLA/14_fin_tip", 1, {"wall_loops": "2", "brim_width": "4"}, "Fin tip")])]),
     "3_Hard-parts_PLA": dict(
-        title=NAME + " - 3 Hard parts (PLA; PETG is better for the motor mounts)",
-        process="0.20mm Standard @BBL A1", filament="Bambu PLA Basic @BBL A1",
+        title=NAME + " - 3 Hard parts (eSUN PLA+)",
+        process="0.20mm Standard @BBL A1", filament="eSUN PLA+ @BBL A1",
         settings={"wall_loops": "3", "top_shell_layers": "4", "bottom_shell_layers": "4", "sparse_infill_density": "100%",
                   "sparse_infill_pattern": "zig-zag", "enable_support": "0", "brim_type": "auto_brim"},
         plates=[("Motor mounts + motor plates",
@@ -377,6 +378,9 @@ def main():
         assert code == 0 and os.path.exists(os.path.join(work, "seed.3mf")), log
         with zipfile.ZipFile(os.path.join(work, "seed.3mf")) as z:
             settings = z.read("Metadata/project_settings.config").decode()
+        ps = json.loads(settings)
+        ps["curr_bed_type"] = BED_TYPE                    # the A1 ships with the textured PEI plate (presets default to Cool Plate)
+        settings = json.dumps(ps, indent=4)
         # 2. assemble all plates
         plates, summary = [], []
         for pi, (plate_name, plate) in enumerate(proj["plates"]):

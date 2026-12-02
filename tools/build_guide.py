@@ -174,8 +174,9 @@ been sliced once by Bambu Studio. Times and weights are the slicer's.
 
 {{PROJECTS}}
 
-About {{hours}} hours of printing in total. The filament presets are Bambu PLA Aero, Bambu PLA Basic and Bambu TPU 95A:
-**if you use another LW-PLA, change the filament preset** (temperature and flow) and keep everything else.
+About {{hours}} hours of printing in total. The filament presets are Bambu PLA Aero, eSUN PLA+ and Bambu TPU 95A,
+unchanged, and every project is set to the **Textured PEI plate**. With another LW-PLA, change only the filament preset
+(temperature and flow, see section 3) and keep everything else.
 
 Tall parts are turned with their long, stiff side along Y, because the A1 moves its bed along Y. Do not re-arrange or
 auto-orient them.
@@ -195,7 +196,7 @@ work because every layer is one closed line. Print **one part per plate**.
 
 | File | Print | Notes |
 |---|---|---|
-| `15_motor_mount_R`, `_L` | 1 + 1 | Short bracket under the leading edge. Stands on the motor face. 2 walls, 25 % infill. **PETG or ASA if you fly in summer** – PLA softens next to a warm motor |
+| `15_motor_mount_R`, `_L` | 1 + 1 | Short bracket under the leading edge. Stands on the motor face. 2 walls, 25 % infill. Printed in eSUN PLA+ with the rest of the hard parts; **PETG or ASA if you fly in hot weather** – PLA+ also softens next to a warm motor |
 | `16_motor_plate_R`, `_L` | 1 + 1 | Flat, 4 walls. Holes for 9 × 9 and 12 × 12 mm M2; two ears for the screws into the mount |
 | `17_body_rib_R`, `_L` | 1 + 1 | Flat, bosses up |
 | `18_wing_rib_R`, `_L` | 1 + 1 | Rib flat, tongue up. **R and L are different** (upper / lower tongue) |
@@ -228,11 +229,9 @@ work because every layer is one closed line. Print **one part per plate**.
 | Slice gap closing radius (Quality → Precision) | **0.001 mm** – the rib slits are only 0.12 mm wide and the default of 0.049 closes them |
 | Bottom shell layers | 3 |
 | Layer height / line width | 0.24 mm / 0.42 mm |
-| Nozzle temperature | 240–250 °C (foaming range – calibrate) |
-| Flow ratio | ≈ 0.50–0.55 once foaming (calibrate) |
-| Bed | 55–60 °C, textured PEI, glue stick |
-| Speed | 30–40 mm/s outer wall |
-| Part cooling | 0–20 % |
+| Filament preset | **Bambu PLA Aero @BBL A1**, unchanged: 220 °C, flow ratio 0.60, max. 6 mm³/s, fan 60–80 % |
+| Bed | Textured PEI plate, 65 °C (preset), thin layer of glue stick |
+| Speed | 40 mm/s outer wall, acceleration 2000–3000 mm/s² |
 | Brim | 6 mm outer brim |
 
 How it works: each rib is a 0.12 mm slit running from the underside up to 0.8 mm below the top skin. The nozzle follows
@@ -249,9 +248,11 @@ full outline):
 there, that the 3 mm rod fits its tube, and that the two beads of each rib have fused. If ribs are missing, the gap
 closing radius is still at its default.
 
-Calibration: print a single-wall cube at 250 °C and lower the flow ratio until the wall measures 0.45–0.50 mm. Use that
-flow for all LW-PLA parts. Weigh your first wing panel against the table in section 2: much heavier means the filament
-is not foaming enough.
+The projects use Bambu's own PLA Aero preset, which is tuned for this filament: leave temperature and flow as they
+are. Weigh your first wing panel against the table in section 2: if it is clearly heavier, the filament is foaming
+less than the preset expects – dry the spool and check that the preset really is "Bambu PLA Aero". With another brand
+of LW-PLA (colorFabb LW-PLA and similar) use that brand's settings instead: typically 240–250 °C, flow about 0.5,
+little part cooling – calibrate with a single-wall cube until the wall measures 0.45–0.50 mm.
 
 ### LW-PLA normal mode (pod, hatches, tail mount, tip sections)
 
