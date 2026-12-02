@@ -1,0 +1,214 @@
+[
+ {
+  "project": "1_Wings-Tail_LW-PLA_spiral-vase",
+  "plate": "Inner wing RIGHT",
+  "index": 1,
+  "parts": [
+   "08_wing_inner_R"
+  ],
+  "grams": 15.61,
+  "time": "1h 43m 10s",
+  "vase": "vase: 397 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "1_Wings-Tail_LW-PLA_spiral-vase",
+  "plate": "Inner wing LEFT",
+  "index": 2,
+  "parts": [
+   "08_wing_inner_L"
+  ],
+  "grams": 15.61,
+  "time": "1h 43m 6s",
+  "vase": "vase: 397 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "1_Wings-Tail_LW-PLA_spiral-vase",
+  "plate": "Outer wing RIGHT",
+  "index": 3,
+  "parts": [
+   "09_wing_outer_R"
+  ],
+  "grams": 23.04,
+  "time": "2h 32m 28s",
+  "vase": "vase: 704 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "1_Wings-Tail_LW-PLA_spiral-vase",
+  "plate": "Outer wing LEFT",
+  "index": 4,
+  "parts": [
+   "09_wing_outer_L"
+  ],
+  "grams": 23.04,
+  "time": "2h 32m 25s",
+  "vase": "vase: 704 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "1_Wings-Tail_LW-PLA_spiral-vase",
+  "plate": "Stabiliser RIGHT (servo side)",
+  "index": 5,
+  "parts": [
+   "11_stab_R"
+  ],
+  "grams": 6.91,
+  "time": "57m 38s",
+  "vase": "vase: 396 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "1_Wings-Tail_LW-PLA_spiral-vase",
+  "plate": "Stabiliser LEFT",
+  "index": 6,
+  "parts": [
+   "11_stab_L"
+  ],
+  "grams": 7.3,
+  "time": "57m 50s",
+  "vase": "vase: 396 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "1_Wings-Tail_LW-PLA_spiral-vase",
+  "plate": "Fin",
+  "index": 7,
+  "parts": [
+   "12_fin"
+  ],
+  "grams": 6.73,
+  "time": "1h 4m 38s",
+  "vase": "vase: 455 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "2_Body_LW-PLA_normal",
+  "plate": "Nose (2 walls)",
+  "index": 1,
+  "parts": [
+   "01_nose"
+  ],
+  "grams": 19.48,
+  "time": "1h 50m 24s",
+  "vase": "outline: 209 layers, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "2_Body_LW-PLA_normal",
+  "plate": "Body FRONT",
+  "index": 2,
+  "parts": [
+   "02_body_front"
+  ],
+  "grams": 11.46,
+  "time": "1h 40m 18s",
+  "vase": "outline: 384 layers, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "2_Body_LW-PLA_normal",
+  "plate": "Body CENTRE",
+  "index": 3,
+  "parts": [
+   "03_body_centre"
+  ],
+  "grams": 16.01,
+  "time": "2h 44m 47s",
+  "vase": "outline: 530 layers, 0 incomplete (worst coverage 100 %)"
+ },
+ {
+  "project": "2_Body_LW-PLA_normal",
+  "plate": "Body REAR + tail mount",
+  "index": 4,
+  "parts": [
+   "04_body_rear",
+   "05_tail_mount"
+  ],
+  "grams": 22.03,
+  "time": "2h 42m 12s",
+  "vase": ""
+ },
+ {
+  "project": "2_Body_LW-PLA_normal",
+  "plate": "Hatches (domed shells, standing)",
+  "index": 5,
+  "parts": [
+   "06_hatch_front",
+   "07_hatch_rear"
+  ],
+  "grams": 10.05,
+  "time": "1h 47m 14s",
+  "vase": ""
+ },
+ {
+  "project": "2_Body_LW-PLA_normal",
+  "plate": "Tip sections",
+  "index": 6,
+  "parts": [
+   "10_wing_tip_L",
+   "10_wing_tip_R",
+   "13_stab_tip_L",
+   "13_stab_tip_R",
+   "14_fin_tip"
+  ],
+  "grams": 23.34,
+  "time": "2h 22m 22s",
+  "vase": ""
+ },
+ {
+  "project": "3_Hard-parts_PLA",
+  "plate": "Motor mounts + motor plates",
+  "index": 1,
+  "parts": [
+   "15_motor_mount_L",
+   "15_motor_mount_R",
+   "16_motor_plate_L",
+   "16_motor_plate_R"
+  ],
+  "grams": 22.32,
+  "time": "1h 8m 53s",
+  "vase": ""
+ },
+ {
+  "project": "3_Hard-parts_PLA",
+  "plate": "Root ribs + bay parts",
+  "index": 2,
+  "parts": [
+   "17_body_rib_L",
+   "17_body_rib_R",
+   "18_wing_rib_L",
+   "18_wing_rib_R",
+   "19_bay_joiner",
+   "20_battery_plate",
+   "21_fc_tray",
+   "22_elevator_joiner",
+   "27_boom_socket",
+   "29_hatch_handle"
+  ],
+  "grams": 43.43,
+  "time": "1h 48m 21s",
+  "vase": ""
+ },
+ {
+  "project": "3_Hard-parts_PLA",
+  "plate": "Horns, backplates, servo covers, keys, pins",
+  "index": 3,
+  "parts": [
+   "23_horn_x3",
+   "24_joint_key_x7",
+   "25_root_pin_x4",
+   "30_horn_backplate_x3",
+   "31_servo_cover_L",
+   "31_servo_cover_R",
+   "32_servo_cover_elev"
+  ],
+  "grams": 16.2,
+  "time": "42m 6s",
+  "vase": ""
+ },
+ {
+  "project": "4_Skid-CamMount_TPU",
+  "plate": "Belly skid + O4 Lite camera cradle",
+  "index": 1,
+  "parts": [
+   "26_belly_skid",
+   "28_o4lite_cam_mount"
+  ],
+  "grams": 6.34,
+  "time": "27m 23s",
+  "vase": ""
+ }
+]
