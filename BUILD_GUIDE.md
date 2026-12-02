@@ -50,11 +50,11 @@ been sliced once by Bambu Studio. Times and weights are the slicer's.
 | Project | Plate | Content | Time | Filament |
 |---|---|---|---|---|
 | `RangerX_1_Wings-Tail_LW-PLA_spiral-vase` | 1 | Inner wing RIGHT | 1h 43m | 15.6 g |
-|  | 2 | Inner wing LEFT | 1h 43m | 15.6 g |
+|  | 2 | Inner wing LEFT | 1h 42m | 15.6 g |
 |  | 3 | Outer wing RIGHT | 2h 32m | 23.0 g |
 |  | 4 | Outer wing LEFT | 2h 32m | 23.0 g |
-|  | 5 | Stabiliser RIGHT (servo side) | 57m 38s | 6.9 g |
-|  | 6 | Stabiliser LEFT | 57m 50s | 7.3 g |
+|  | 5 | Stabiliser RIGHT (servo side) | 57m 30s | 6.9 g |
+|  | 6 | Stabiliser LEFT | 57m 42s | 7.3 g |
 |  | 7 | Fin | 1h 4m | 6.7 g |
 | `RangerX_2_Body_LW-PLA_normal` | 1 | Nose (2 walls) | 1h 50m | 19.5 g |
 |  | 2 | Body FRONT | 1h 40m | 11.5 g |
@@ -255,7 +255,9 @@ Dry-fit every step before gluing. The numbers match `preview/build.html`.
 5. **Wing rib.** Two root pins in the rib, then glue the rib to the wing root. R and L ribs differ: the right one has
    the upper tongue with the plain hole, the left one the lower tongue that the screw threads into.
 6. **Aileron.** Cut through the top skin along the hinge line; the V-groove underneath guides the knife. Sand until it
-   moves freely, tape-hinge it on top. **Horn:** on the underside of the aileron there is a small guide pocket for the
+   moves freely, tape-hinge it on top. There is a 2 mm gap at both ends of the aileron (to the inner panel and to the
+   tip section): keep it free of glue and brim residue, and lightly sand the end faces if the aileron rubs anywhere.
+   **Horn:** on the underside of the aileron there is a small guide pocket for the
    horn stem. Open the top skin above it with a knife tip, push the horn stem in from below until the base plate sits
    on the surface, snap the backplate onto the stem from the top, trim the stem 1 mm above the backplate and add a
    drop of CA. The pushrod holes sit right below the hinge line.

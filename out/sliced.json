@@ -6,8 +6,8 @@
   "parts": [
    "08_wing_inner_R"
   ],
-  "grams": 15.61,
-  "time": "1h 43m 10s",
+  "grams": 15.59,
+  "time": "1h 43m 1s",
   "vase": "vase: 397 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
  },
  {
@@ -17,8 +17,8 @@
   "parts": [
    "08_wing_inner_L"
   ],
-  "grams": 15.61,
-  "time": "1h 43m 6s",
+  "grams": 15.59,
+  "time": "1h 42m 57s",
   "vase": "vase: 397 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
  },
  {
@@ -28,7 +28,7 @@
   "parts": [
    "09_wing_outer_R"
   ],
-  "grams": 23.04,
+  "grams": 23.01,
   "time": "2h 32m 28s",
   "vase": "vase: 704 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
  },
@@ -39,8 +39,8 @@
   "parts": [
    "09_wing_outer_L"
   ],
-  "grams": 23.04,
-  "time": "2h 32m 25s",
+  "grams": 23.01,
+  "time": "2h 32m 24s",
   "vase": "vase: 704 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
  },
  {
@@ -50,8 +50,8 @@
   "parts": [
    "11_stab_R"
   ],
-  "grams": 6.91,
-  "time": "57m 38s",
+  "grams": 6.88,
+  "time": "57m 30s",
   "vase": "vase: 396 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
  },
  {
@@ -61,8 +61,8 @@
   "parts": [
    "11_stab_L"
   ],
-  "grams": 7.3,
-  "time": "57m 50s",
+  "grams": 7.27,
+  "time": "57m 42s",
   "vase": "vase: 396 layers, 0 interrupted, 0 incomplete (worst coverage 100 %)"
  },
  {
@@ -106,7 +106,7 @@
    "03_body_centre"
   ],
   "grams": 16.01,
-  "time": "2h 44m 47s",
+  "time": "2h 44m 48s",
   "vase": "outline: 530 layers, 0 incomplete (worst coverage 100 %)"
  },
  {
@@ -179,7 +179,7 @@
    "29_hatch_handle"
   ],
   "grams": 43.43,
-  "time": "1h 48m 21s",
+  "time": "1h 48m 22s",
   "vase": ""
  },
  {

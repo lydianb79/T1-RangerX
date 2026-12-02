@@ -55,6 +55,8 @@ LOCK = dict(x=272.0, w=16.0, t=3.2, z=12.0, reach=6.0)   # locking tongues: both
 W_RIBS = (dict(slope=0.75, c0=60, c1=360, step=46), dict(slope=-0.75, c0=200, c1=520, step=46))     # wing ribs: x = c + slope * (s - s_root)
 S_RIBS = (dict(slope=0.75, c0=440, c1=610, step=34), dict(slope=-0.75, c0=560, c1=720, step=34))    # stabiliser
 F_RIBS = (dict(slope=0.75, c0=430, c1=600, step=34), dict(slope=-0.75, c0=540, c1=700, step=34))    # fin
+CS_GAP = 2.0                                             # clearance at both ends of every control surface (prints, glue and
+                                                         # elephant foot eat into it; the swept hinge only needs 0.2 mm)
 TIP_PLUG = 4.0                                           # tip caps plug this far into the open end of a vase part
 
 # ---- motor mounts (PLA / PETG): short bracket under the leading edge, motor right in front of the wing, ESC under it

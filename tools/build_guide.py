@@ -335,7 +335,9 @@ Dry-fit every step before gluing. The numbers match `preview/build.html`.
 5. **Wing rib.** Two root pins in the rib, then glue the rib to the wing root. R and L ribs differ: the right one has
    the upper tongue with the plain hole, the left one the lower tongue that the screw threads into.
 6. **Aileron.** Cut through the top skin along the hinge line; the V-groove underneath guides the knife. Sand until it
-   moves freely, tape-hinge it on top. **Horn:** on the underside of the aileron there is a small guide pocket for the
+   moves freely, tape-hinge it on top. There is a 2 mm gap at both ends of the aileron (to the inner panel and to the
+   tip section): keep it free of glue and brim residue, and lightly sand the end faces if the aileron rubs anywhere.
+   **Horn:** on the underside of the aileron there is a small guide pocket for the
    horn stem. Open the top skin above it with a knife tip, push the horn stem in from below until the base plate sits
    on the surface, snap the backplate onto the stem from the top, trim the stem 1 mm above the backplate and add a
    drop of CA. The pushrod holes sit right below the hinge line.

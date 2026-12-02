@@ -687,8 +687,8 @@ def build_wing():
     # 5. aileron: V-groove under the hinge line, horn slot, and clearance to the neighbours at both ends
     cut.append(hinge_groove(W, under, ys, yt, hx, ys, yt + 1))
     cut.append(horn_pocket(W, raw, hx(W_HORN_Y), W_HORN_Y))
-    cut.append(box(hx(ys) - 1.0, 400, ys - 0.8, ys, -90, 160))            # top of the inner panel, behind the hinge line
-    cut.append(box(hx(yt) + 0.3, 400, yt - 0.8, yt + 1, -90, 160))        # tip end of the aileron
+    cut.append(box(hx(ys) - 1.0, 400, ys - CS_GAP, ys, -90, 160))         # top of the inner panel, behind the hinge line
+    cut.append(box(hx(yt) + 0.3, 400, yt - CS_GAP, yt + 1, -90, 160))     # tip end of the aileron
     # 6. joint keys between the panels
     for x in SPLIT_KEYS_X:
         assert W.thick(ys, x) > KEY["w"] + 2.0, x
@@ -842,7 +842,7 @@ def build_stab(servo):
     # no slit here: the front edge of this slot opens into the hinge groove, which already connects it to the outside
     # (a slit as well would cut the skin between groove and slit loose)
     cut += slot((jx, s0, rz), (0, 1, 0), (1, 0, 0), (0, 0, 1), JOINER["reach"] + 0.4, JOINER["x1"] - JOINER["x0"] + 0.3, JOINER["t"] + 0.3, "mid", slit=False)
-    cut.append(box(G.X_SHINGE + 0.3, 700, s1 - 0.8, s1 + 1, -90, 160))
+    cut.append(box(G.X_SHINGE + 0.3, 700, s1 - CS_GAP, s1 + 1, -90, 160))   # tip end of the elevator
     half = biggest(cut_all(raw, cut))
     print("stab ribs: %d" % len(ribs))
     return half
